@@ -1,0 +1,343 @@
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+--bg:#08090e;--s1:#0f1018;--s2:#161720;--s3:#1e1f2e;
+--acc:#4f6ef7;--acc2:#818cf8;--text:#eeeef5;--muted:#8888aa;--border:#25263a;
+--green:#34d399;--purple:#a78bfa;--cyan:#22d3ee;--orange:#fb923c;
+}
+a{text-decoration:none;color:inherit}
+</style>
+
+<div style="background:var(--bg);color:var(--text);font-family:'Inter',sans-serif;min-height:100vh">
+
+  <nav style="display:flex;align-items:center;justify-content:space-between;padding:1rem 2rem;border-bottom:1px solid var(--border);background:rgba(8,9,14,0.95)">
+    <div style="display:flex;align-items:center;gap:10px">
+      <div style="width:28px;height:28px;border-radius:6px;background:var(--acc);display:flex;align-items:center;justify-content:center">
+        <div style="width:12px;height:12px;border:2px solid #fff;border-radius:2px"></div>
+      </div>
+      <span style="font-size:15px;font-weight:600;letter-spacing:-0.3px">Webcore</span>
+    </div>
+    <div style="display:flex;gap:1.5rem;align-items:center">
+      <span style="font-size:13px;color:var(--muted);cursor:pointer">Services</span>
+      <span style="font-size:13px;color:var(--muted);cursor:pointer">Projects</span>
+      <span style="font-size:13px;color:var(--muted);cursor:pointer">Process</span>
+      <span style="font-size:13px;color:var(--muted);cursor:pointer">FAQ</span>
+      <button onclick="sendPrompt('I want to start a project with Webcore Agency')" style="background:var(--acc);border:none;color:#fff;padding:8px 16px;border-radius:7px;font-size:13px;font-weight:500;cursor:pointer">Start a project ↗</button>
+    </div>
+  </nav>
+
+  <section style="padding:5rem 2rem 4rem;max-width:680px;margin:0 auto;text-align:center">
+    <div style="display:inline-flex;align-items:center;gap:8px;background:rgba(79,110,247,0.1);border:1px solid rgba(79,110,247,0.25);border-radius:99px;padding:5px 14px;margin-bottom:1.75rem">
+      <span style="width:6px;height:6px;border-radius:50%;background:var(--green);display:inline-block"></span>
+      <span style="font-size:12px;color:var(--acc2);font-weight:500">Build. Automate. Scale.</span>
+    </div>
+    <h1 style="font-size:44px;font-weight:600;line-height:1.12;letter-spacing:-1.5px;margin-bottom:1.25rem">
+      We transform ideas into<br>
+      <span style="color:var(--acc2)">modern digital products</span>
+    </h1>
+    <p style="font-size:15px;color:var(--muted);line-height:1.75;max-width:480px;margin:0 auto 2rem">Websites · Mobile Apps · AI Solutions · SaaS Products. We help businesses grow, automate operations, and deliver exceptional customer experiences.</p>
+    <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap">
+      <button onclick="sendPrompt('I want to start a project with Webcore Agency')" style="background:var(--acc);border:none;color:#fff;padding:12px 24px;border-radius:8px;font-size:14px;font-weight:500;cursor:pointer">Start your project ↗</button>
+      <button onclick="sendPrompt('Show me Webcore Agency work and case studies')" style="background:transparent;border:1px solid var(--border);color:var(--text);padding:12px 24px;border-radius:8px;font-size:14px;cursor:pointer">View our work</button>
+    </div>
+  </section>
+
+  <section style="padding:0 2rem 4rem;max-width:680px;margin:0 auto">
+    <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:12px;text-align:center">
+      <div style="background:var(--s1);border:1px solid var(--border);border-radius:12px;padding:1.25rem">
+        <p style="font-size:26px;font-weight:600;color:var(--text)">50+</p>
+        <p style="font-size:11px;color:var(--muted);margin-top:4px">Projects delivered</p>
+      </div>
+      <div style="background:var(--s1);border:1px solid var(--border);border-radius:12px;padding:1.25rem">
+        <p style="font-size:26px;font-weight:600;color:var(--text)">10+</p>
+        <p style="font-size:11px;color:var(--muted);margin-top:4px">Industries served</p>
+      </div>
+      <div style="background:var(--s1);border:1px solid var(--border);border-radius:12px;padding:1.25rem">
+        <p style="font-size:26px;font-weight:600;color:var(--text)">3x</p>
+        <p style="font-size:11px;color:var(--muted);margin-top:4px">Avg. ROI for clients</p>
+      </div>
+      <div style="background:var(--s1);border:1px solid var(--border);border-radius:12px;padding:1.25rem">
+        <p style="font-size:26px;font-weight:600;color:var(--text)">24/7</p>
+        <p style="font-size:11px;color:var(--muted);margin-top:4px">Support available</p>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding:0 2rem 4rem;max-width:680px;margin:0 auto">
+    <p style="font-size:11px;font-weight:600;letter-spacing:2px;color:var(--acc);text-transform:uppercase;margin-bottom:1.5rem">What we do</p>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px">
+
+      <div style="background:var(--s1);border:1px solid var(--border);border-radius:12px;padding:1.25rem">
+        <div style="width:36px;height:36px;border-radius:8px;background:rgba(79,110,247,0.15);border:1px solid rgba(79,110,247,0.25);display:flex;align-items:center;justify-content:center;margin-bottom:12px">
+          <i class="ti ti-world" style="font-size:18px;color:var(--acc2)" aria-hidden="true"></i>
+        </div>
+        <p style="font-size:14px;font-weight:500;margin-bottom:6px">Website development</p>
+        <p style="font-size:12px;color:var(--muted);line-height:1.6">Professional websites built for speed, SEO, and conversion.</p>
+      </div>
+
+      <div style="background:var(--s1);border:1px solid var(--border);border-radius:12px;padding:1.25rem">
+        <div style="width:36px;height:36px;border-radius:8px;background:rgba(52,211,153,0.12);border:1px solid rgba(52,211,153,0.25);display:flex;align-items:center;justify-content:center;margin-bottom:12px">
+          <i class="ti ti-device-mobile" style="font-size:18px;color:var(--green)" aria-hidden="true"></i>
+        </div>
+        <p style="font-size:14px;font-weight:500;margin-bottom:6px">Mobile app development</p>
+        <p style="font-size:12px;color:var(--muted);line-height:1.6">Custom Android apps with modern technologies and intuitive UX.</p>
+      </div>
+
+      <div style="background:var(--s1);border:1px solid var(--border);border-radius:12px;padding:1.25rem">
+        <div style="width:36px;height:36px;border-radius:8px;background:rgba(167,139,250,0.12);border:1px solid rgba(167,139,250,0.25);display:flex;align-items:center;justify-content:center;margin-bottom:12px">
+          <i class="ti ti-brain" style="font-size:18px;color:var(--purple)" aria-hidden="true"></i>
+        </div>
+        <p style="font-size:14px;font-weight:500;margin-bottom:6px">AI solutions</p>
+        <p style="font-size:12px;color:var(--muted);line-height:1.6">Chatbots, business automation, and intelligent workflows.</p>
+      </div>
+
+      <div style="background:var(--s1);border:1px solid var(--border);border-radius:12px;padding:1.25rem">
+        <div style="width:36px;height:36px;border-radius:8px;background:rgba(34,211,238,0.12);border:1px solid rgba(34,211,238,0.25);display:flex;align-items:center;justify-content:center;margin-bottom:12px">
+          <i class="ti ti-cloud" style="font-size:18px;color:var(--cyan)" aria-hidden="true"></i>
+        </div>
+        <p style="font-size:14px;font-weight:500;margin-bottom:6px">SaaS development</p>
+        <p style="font-size:12px;color:var(--muted);line-height:1.6">Cloud platforms designed to automate business processes and scale.</p>
+      </div>
+
+      <div style="background:var(--s1);border:1px solid var(--border);border-radius:12px;padding:1.25rem">
+        <div style="width:36px;height:36px;border-radius:8px;background:rgba(251,146,60,0.12);border:1px solid rgba(251,146,60,0.25);display:flex;align-items:center;justify-content:center;margin-bottom:12px">
+          <i class="ti ti-bolt" style="font-size:18px;color:var(--orange)" aria-hidden="true"></i>
+        </div>
+        <p style="font-size:14px;font-weight:500;margin-bottom:6px">Business automation</p>
+        <p style="font-size:12px;color:var(--muted);line-height:1.6">Reduce repetitive work through smart integrations and systems.</p>
+      </div>
+
+      <div style="background:var(--s1);border:1px solid var(--border);border-radius:12px;padding:1.25rem">
+        <div style="width:36px;height:36px;border-radius:8px;background:rgba(79,110,247,0.12);border:1px solid rgba(79,110,247,0.25);display:flex;align-items:center;justify-content:center;margin-bottom:12px">
+          <i class="ti ti-trending-up" style="font-size:18px;color:var(--acc)" aria-hidden="true"></i>
+        </div>
+        <p style="font-size:14px;font-weight:500;margin-bottom:6px">Digital marketing</p>
+        <p style="font-size:12px;color:var(--muted);line-height:1.6">SEO, advertising, and digital strategy to reach more customers.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <section style="padding:0 2rem 4rem;max-width:680px;margin:0 auto">
+    <p style="font-size:11px;font-weight:600;letter-spacing:2px;color:var(--acc);text-transform:uppercase;margin-bottom:1.5rem">Featured projects</p>
+    <div style="display:flex;flex-direction:column;gap:12px">
+
+      <div style="background:var(--s1);border:1px solid var(--border);border-radius:12px;overflow:hidden">
+        <div style="height:130px;background:var(--s2);display:flex;align-items:center;justify-content:center;gap:16px;border-bottom:1px solid var(--border)">
+          <div style="background:var(--s3);border:1px solid var(--border);border-radius:10px;padding:12px 16px;min-width:140px">
+            <p style="font-size:10px;color:var(--muted);margin-bottom:8px">Service catalog</p>
+            <div style="display:flex;flex-direction:column;gap:5px">
+              <div style="display:flex;justify-content:space-between;align-items:center"><span style="font-size:11px;color:var(--text)">Pipe repair</span><span style="font-size:10px;color:var(--green)">$120</span></div>
+              <div style="display:flex;justify-content:space-between;align-items:center"><span style="font-size:11px;color:var(--text)">Drain cleaning</span><span style="font-size:10px;color:var(--green)">$80</span></div>
+              <div style="display:flex;justify-content:space-between;align-items:center"><span style="font-size:11px;color:var(--text)">Installation</span><span style="font-size:10px;color:var(--green)">$200</span></div>
+            </div>
+          </div>
+          <div style="display:flex;flex-direction:column;gap:8px">
+            <div style="background:var(--s3);border:1px solid rgba(52,211,153,0.3);border-radius:7px;padding:7px 12px;display:flex;align-items:center;gap:8px">
+              <i class="ti ti-brand-whatsapp" style="font-size:15px;color:var(--green)" aria-hidden="true"></i>
+              <span style="font-size:11px;color:var(--text)">WhatsApp inquiry</span>
+            </div>
+            <div style="background:rgba(79,110,247,0.15);border:1px solid rgba(79,110,247,0.3);border-radius:7px;padding:7px 12px;text-align:center">
+              <span style="font-size:11px;color:var(--acc2)">Book now</span>
+            </div>
+          </div>
+        </div>
+        <div style="padding:1.1rem 1.25rem;display:flex;align-items:flex-start;justify-content:space-between">
+          <div>
+            <p style="font-size:14px;font-weight:500;margin-bottom:5px">Plumbing service platform</p>
+            <p style="font-size:12px;color:var(--muted);line-height:1.6">Service catalog, WhatsApp inquiries, rate listings, and mobile-friendly booking workflow.</p>
+          </div>
+          <span style="font-size:11px;background:rgba(52,211,153,0.1);color:var(--green);padding:3px 10px;border-radius:99px;border:1px solid rgba(52,211,153,0.2);white-space:nowrap;margin-left:12px">Home services</span>
+        </div>
+      </div>
+
+      <div style="background:var(--s1);border:1px solid var(--border);border-radius:12px;overflow:hidden">
+        <div style="height:130px;background:var(--s2);display:flex;align-items:center;justify-content:center;border-bottom:1px solid var(--border)">
+          <div style="background:var(--s3);border:1px solid rgba(167,139,250,0.3);border-radius:10px;padding:12px 16px;width:220px">
+            <div style="display:flex;align-items:center;gap:8px;margin-bottom:10px">
+              <div style="width:8px;height:8px;border-radius:50%;background:var(--purple)"></div>
+              <span style="font-size:11px;color:var(--purple)">AI assistant online</span>
+            </div>
+            <div style="background:rgba(167,139,250,0.08);border-radius:6px;padding:7px 10px;margin-bottom:6px">
+              <p style="font-size:10px;color:var(--muted)">Customer</p>
+              <p style="font-size:11px;color:var(--text)">What are your opening hours?</p>
+            </div>
+            <div style="background:rgba(167,139,250,0.15);border-radius:6px;padding:7px 10px">
+              <p style="font-size:10px;color:var(--purple)">AI assistant</p>
+              <p style="font-size:11px;color:var(--text)">We're open Mon–Sat, 9am–6pm. Want to book a slot?</p>
+            </div>
+          </div>
+        </div>
+        <div style="padding:1.1rem 1.25rem;display:flex;align-items:flex-start;justify-content:space-between">
+          <div>
+            <p style="font-size:14px;font-weight:500;margin-bottom:5px">AI business assistant</p>
+            <p style="font-size:12px;color:var(--muted);line-height:1.6">Answers questions, collects leads, schedules appointments, and automates repetitive tasks.</p>
+          </div>
+          <span style="font-size:11px;background:rgba(167,139,250,0.1);color:var(--purple);padding:3px 10px;border-radius:99px;border:1px solid rgba(167,139,250,0.2);white-space:nowrap;margin-left:12px">AI</span>
+        </div>
+      </div>
+
+      <div style="background:var(--s1);border:1px solid var(--border);border-radius:12px;overflow:hidden">
+        <div style="height:130px;background:var(--s2);display:flex;align-items:center;justify-content:center;gap:14px;border-bottom:1px solid var(--border)">
+          <div style="display:flex;flex-direction:column;gap:6px">
+            <div style="background:rgba(34,211,238,0.1);border:1px solid rgba(34,211,238,0.25);border-radius:7px;padding:7px 14px;display:flex;align-items:center;gap:8px">
+              <i class="ti ti-calendar" style="font-size:14px;color:var(--cyan)" aria-hidden="true"></i>
+              <span style="font-size:11px;color:var(--text)">Mon 14 Jul — 10:00</span>
+              <span style="font-size:10px;background:rgba(52,211,153,0.15);color:var(--green);padding:2px 7px;border-radius:4px">Free</span>
+            </div>
+            <div style="background:rgba(34,211,238,0.1);border:1px solid rgba(34,211,238,0.25);border-radius:7px;padding:7px 14px;display:flex;align-items:center;gap:8px">
+              <i class="ti ti-calendar" style="font-size:14px;color:var(--cyan)" aria-hidden="true"></i>
+              <span style="font-size:11px;color:var(--text)">Mon 14 Jul — 11:00</span>
+              <span style="font-size:10px;background:rgba(251,146,60,0.15);color:var(--orange);padding:2px 7px;border-radius:4px">Taken</span>
+            </div>
+            <div style="background:rgba(34,211,238,0.1);border:1px solid rgba(34,211,238,0.25);border-radius:7px;padding:7px 14px;display:flex;align-items:center;gap:8px">
+              <i class="ti ti-calendar" style="font-size:14px;color:var(--cyan)" aria-hidden="true"></i>
+              <span style="font-size:11px;color:var(--text)">Mon 14 Jul — 14:00</span>
+              <span style="font-size:10px;background:rgba(52,211,153,0.15);color:var(--green);padding:2px 7px;border-radius:4px">Free</span>
+            </div>
+          </div>
+        </div>
+        <div style="padding:1.1rem 1.25rem;display:flex;align-items:flex-start;justify-content:space-between">
+          <div>
+            <p style="font-size:14px;font-weight:500;margin-bottom:5px">Smart booking system</p>
+            <p style="font-size:12px;color:var(--muted);line-height:1.6">Validates time slots before confirmation to eliminate scheduling conflicts.</p>
+          </div>
+          <span style="font-size:11px;background:rgba(34,211,238,0.1);color:var(--cyan);padding:3px 10px;border-radius:99px;border:1px solid rgba(34,211,238,0.2);white-space:nowrap;margin-left:12px">SaaS</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section style="padding:0 2rem 4rem;max-width:680px;margin:0 auto">
+    <p style="font-size:11px;font-weight:600;letter-spacing:2px;color:var(--acc);text-transform:uppercase;margin-bottom:1.5rem">Our process</p>
+    <div style="display:flex;flex-direction:column;gap:0">
+      <div id="steps"></div>
+    </div>
+  </section>
+
+  <section style="padding:0 2rem 4rem;max-width:680px;margin:0 auto">
+    <p style="font-size:11px;font-weight:600;letter-spacing:2px;color:var(--acc);text-transform:uppercase;margin-bottom:1.5rem">Industries we serve</p>
+    <div style="display:flex;flex-wrap:wrap;gap:8px">
+      <span style="background:var(--s1);border:1px solid var(--border);border-radius:99px;padding:6px 14px;font-size:12px;color:var(--muted)">Plumbing and home services</span>
+      <span style="background:var(--s1);border:1px solid var(--border);border-radius:99px;padding:6px 14px;font-size:12px;color:var(--muted)">Retail</span>
+      <span style="background:var(--s1);border:1px solid var(--border);border-radius:99px;padding:6px 14px;font-size:12px;color:var(--muted)">Clothing stores</span>
+      <span style="background:var(--s1);border:1px solid var(--border);border-radius:99px;padding:6px 14px;font-size:12px;color:var(--muted)">Healthcare</span>
+      <span style="background:var(--s1);border:1px solid var(--border);border-radius:99px;padding:6px 14px;font-size:12px;color:var(--muted)">Education</span>
+      <span style="background:var(--s1);border:1px solid var(--border);border-radius:99px;padding:6px 14px;font-size:12px;color:var(--muted)">Restaurants</span>
+      <span style="background:var(--s1);border:1px solid var(--border);border-radius:99px;padding:6px 14px;font-size:12px;color:var(--muted)">Real estate</span>
+      <span style="background:var(--s1);border:1px solid var(--border);border-radius:99px;padding:6px 14px;font-size:12px;color:var(--muted)">Gyms and fitness</span>
+      <span style="background:var(--s1);border:1px solid var(--border);border-radius:99px;padding:6px 14px;font-size:12px;color:var(--muted)">Startups</span>
+      <span style="background:var(--s1);border:1px solid var(--border);border-radius:99px;padding:6px 14px;font-size:12px;color:var(--muted)">Local businesses</span>
+    </div>
+  </section>
+
+  <section style="padding:0 2rem 4rem;max-width:680px;margin:0 auto">
+    <p style="font-size:11px;font-weight:600;letter-spacing:2px;color:var(--acc);text-transform:uppercase;margin-bottom:1.5rem">Technologies</p>
+    <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:12px">
+      <div style="background:var(--s1);border:1px solid var(--border);border-radius:12px;padding:1rem">
+        <p style="font-size:11px;color:var(--acc2);font-weight:500;margin-bottom:10px">Frontend</p>
+        <div style="display:flex;flex-direction:column;gap:5px">
+          <span style="font-size:12px;color:var(--muted)">HTML5 / CSS3</span>
+          <span style="font-size:12px;color:var(--muted)">JavaScript</span>
+          <span style="font-size:12px;color:var(--muted)">Flutter</span>
+        </div>
+      </div>
+      <div style="background:var(--s1);border:1px solid var(--border);border-radius:12px;padding:1rem">
+        <p style="font-size:11px;color:var(--green);font-weight:500;margin-bottom:10px">Backend</p>
+        <div style="display:flex;flex-direction:column;gap:5px">
+          <span style="font-size:12px;color:var(--muted)">Firebase</span>
+          <span style="font-size:12px;color:var(--muted)">SQL</span>
+          <span style="font-size:12px;color:var(--muted)">REST APIs</span>
+        </div>
+      </div>
+      <div style="background:var(--s1);border:1px solid var(--border);border-radius:12px;padding:1rem">
+        <p style="font-size:11px;color:var(--purple);font-weight:500;margin-bottom:10px">AI</p>
+        <div style="display:flex;flex-direction:column;gap:5px">
+          <span style="font-size:12px;color:var(--muted)">OpenAI APIs</span>
+          <span style="font-size:12px;color:var(--muted)">Automation</span>
+          <span style="font-size:12px;color:var(--muted)">Prompt eng.</span>
+        </div>
+      </div>
+      <div style="background:var(--s1);border:1px solid var(--border);border-radius:12px;padding:1rem">
+        <p style="font-size:11px;color:var(--orange);font-weight:500;margin-bottom:10px">Tools</p>
+        <div style="display:flex;flex-direction:column;gap:5px">
+          <span style="font-size:12px;color:var(--muted)">Figma</span>
+          <span style="font-size:12px;color:var(--muted)">Git</span>
+          <span style="font-size:12px;color:var(--muted)">VS Code</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding:0 2rem 4rem;max-width:680px;margin:0 auto">
+    <p style="font-size:11px;font-weight:600;letter-spacing:2px;color:var(--acc);text-transform:uppercase;margin-bottom:1.5rem">Frequently asked questions</p>
+    <div id="faq" style="display:flex;flex-direction:column;gap:8px"></div>
+  </section>
+
+  <section style="padding:0 2rem 5rem;max-width:680px;margin:0 auto">
+    <div style="background:var(--s1);border:1px solid rgba(79,110,247,0.3);border-radius:16px;padding:2.5rem;text-align:center">
+      <p style="font-size:26px;font-weight:600;letter-spacing:-0.5px;margin-bottom:0.75rem">Let's build something great</p>
+      <p style="font-size:14px;color:var(--muted);line-height:1.7;max-width:400px;margin:0 auto 1.75rem">Whether you need a website, mobile app, AI solution, or SaaS platform — Webcore is ready.</p>
+      <button onclick="sendPrompt('Contact Webcore Agency to start a project')" style="background:var(--acc);border:none;color:#fff;padding:13px 28px;border-radius:8px;font-size:14px;font-weight:500;cursor:pointer">Contact us ↗</button>
+    </div>
+  </section>
+
+  <footer style="border-top:1px solid var(--border);padding:1.5rem 2rem;max-width:680px;margin:0 auto;display:flex;justify-content:space-between;align-items:center">
+    <div style="display:flex;align-items:center;gap:8px">
+      <div style="width:22px;height:22px;border-radius:5px;background:var(--acc);display:flex;align-items:center;justify-content:center"><div style="width:9px;height:9px;border:1.5px solid #fff;border-radius:2px"></div></div>
+      <span style="font-size:13px;color:var(--muted)">Webcore Agency © 2026</span>
+    </div>
+    <p style="font-size:12px;color:var(--muted)">Build. Automate. Scale.</p>
+  </footer>
+
+</div>
+
+<script>
+const steps=[
+  {n:'01',t:'Discovery',d:'We learn about your business, customers, and objectives.'},
+  {n:'02',t:'Planning',d:'We design the most effective technical solution.'},
+  {n:'03',t:'Design',d:'Clean, modern, and user-friendly interfaces.'},
+  {n:'04',t:'Development',d:'Secure, scalable, and maintainable software.'},
+  {n:'05',t:'Testing',d:'Comprehensive quality assurance before launch.'},
+  {n:'06',t:'Launch and support',d:'Deployment with continued maintenance and improvements.'}
+];
+const sc=document.getElementById('steps');
+sc.innerHTML=steps.map((s,i)=>`
+<div style="display:flex;gap:16px;padding:1rem 0;${i<steps.length-1?'border-bottom:1px solid var(--border)':''}">
+  <div style="width:32px;height:32px;border-radius:8px;background:rgba(79,110,247,0.12);border:1px solid rgba(79,110,247,0.2);display:flex;align-items:center;justify-content:center;flex-shrink:0">
+    <span style="font-size:11px;color:var(--acc2);font-weight:600">${s.n}</span>
+  </div>
+  <div>
+    <p style="font-size:14px;font-weight:500;margin-bottom:4px">${s.t}</p>
+    <p style="font-size:13px;color:var(--muted);line-height:1.6">${s.d}</p>
+  </div>
+</div>`).join('');
+
+const faqs=[
+  {q:'How long does a website take?',a:'Most business websites are completed within 1–3 weeks, depending on scope.'},
+  {q:'Do you build custom software?',a:'Yes. Every solution is tailored to the client\'s specific requirements.'},
+  {q:'Can you add AI to an existing website?',a:'Yes. AI-powered chatbots and intelligent features can often be integrated into existing systems.'},
+  {q:'Do you provide maintenance?',a:'Yes. We offer ongoing support, updates, and feature enhancements after launch.'}
+];
+const fc=document.getElementById('faq');
+fc.innerHTML=faqs.map((f,i)=>`
+<div style="background:var(--s1);border:1px solid var(--border);border-radius:10px;padding:1rem 1.25rem;cursor:pointer" id="faq${i}" onclick="toggleFaq(${i})">
+  <div style="display:flex;justify-content:space-between;align-items:center">
+    <p style="font-size:14px;font-weight:500">${f.q}</p>
+    <i class="ti ti-chevron-down" id="faqicon${i}" style="font-size:16px;color:var(--muted);transition:transform 0.2s" aria-hidden="true"></i>
+  </div>
+  <p id="faqans${i}" style="font-size:13px;color:var(--muted);line-height:1.65;margin-top:0;max-height:0;overflow:hidden;transition:all 0.2s">${f.a}</p>
+</div>`).join('');
+
+function toggleFaq(i){
+  const ans=document.getElementById('faqans'+i);
+  const icon=document.getElementById('faqicon'+i);
+  const open=ans.style.maxHeight!='0px'&&ans.style.maxHeight!='';
+  ans.style.maxHeight=open?'0':'80px';
+  ans.style.marginTop=open?'0':'10px';
+  icon.style.transform=open?'rotate(0deg)':'rotate(180deg)';
+}
+</script>
